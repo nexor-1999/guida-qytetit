@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logoja brenda aplikacionit (pa sfond, e prerë rreth vizatimit) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="72" android:viewportHeight="72">
+  <group android:translateX="-18" android:translateY="-20">
+    <path android:fillColor="#EFE7DA" android:pathData="M18,20 H90 V92 H18 Z" />
+      <path android:fillColor="#B5482B" android:pathData="M60.4,31 A6.4,6.4 0 1,1 47.6,31 A6.4,6.4 0 1,1 60.4,31 Z" />
+      <path android:fillColor="#1F3A2B" android:pathData="M29.5,79 L31,68.5 L33.6,61 L32.8,55.6 L36.6,49.6 L39.2,44.2 L43.4,40.8 L46.6,43.2 L48.6,48.2 L49.9,55.4 L50.4,64.5 L50.6,79 Z" />
+      <path android:fillColor="#1F3A2B" android:pathData="M57.4,79 L57.8,66.4 L58.7,56.2 L60.2,48.4 L62.7,42.6 L66.6,37.9 L69.6,39.8 L71.5,44.8 L73.4,44.1 L75.6,50.3 L76.7,58.2 L78.6,68.2 L79.2,79 Z" />
+      <path android:strokeColor="#EFE7DA" android:strokeWidth="1.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M41.8,50.5 L44.4,58.6 L42.6,65.2" />
+      <path android:strokeColor="#EFE7DA" android:strokeWidth="1.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M67,45 L64.8,53.6 L67.4,61.4" />
+      <path android:strokeColor="#1F3A2B" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M22.5,79 H85.5" />
+      <path android:strokeColor="#1F3A2B" android:strokeWidth="1.5" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M53.1,66 L49.2,88 M54.9,66 L58.8,88" />
+      <path android:strokeColor="#1F3A2B" android:strokeWidth="1.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M51.6,74.5 H56.4 M50.6,80.5 H57.4 M49.7,86 H58.3" />
+  </group>
+</vector>
