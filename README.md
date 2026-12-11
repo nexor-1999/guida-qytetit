@@ -2,7 +2,7 @@
 
 Aplikacion Android për qytetin **Drenas** (Kosovë), i bërë si projekt shkollor me **Kotlin** dhe **Jetpack Compose**.
 
-Autori: **Ermond Bujupi**
+Autori: **Ermond Bujupi** dhe Ben Cakiqi
 
 ## Çka bën aplikacioni
 
